@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "pythondjangoproject"
+version = "0.1.0"
+description = ""
+authors = ["Semen Burov <rileys@bk.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+django = "^6.0.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
